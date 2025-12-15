@@ -34,7 +34,7 @@ jobs:
           echo commit=$(echo ${{ github.sha }} | cut -c 1-7) >> $GITHUB_ENV
 
       - name: Archive
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: 'aegisdb_v${{ env.version }}@${{ env.commit }}'
           path: |
